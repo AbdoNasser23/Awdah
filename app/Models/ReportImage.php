@@ -2,14 +2,14 @@
 
 namespace App\Models;
 
+use App\Enums\AiStatus;
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
-use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class ReportImage extends Model
 {
-    use HasFactory, HasUuids;
+    use HasUuids;
 
     protected $fillable = [
         'report_id',
@@ -20,10 +20,18 @@ class ReportImage extends Model
         'sort_order',
     ];
 
+    protected $attributes = [
+        'ai_status' => 'pending',
+        'is_primary' => false,
+    ];
+
+    protected $hidden = ['face_embedding'];
+
     protected function casts(): array
     {
         return [
             'face_embedding' => 'array',
+            'ai_status' => AiStatus::class,
             'is_primary' => 'boolean',
             'sort_order' => 'integer',
         ];

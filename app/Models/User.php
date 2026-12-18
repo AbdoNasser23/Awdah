@@ -3,7 +3,6 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
-use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Database\Eloquent\SoftDeletes;
 use Illuminate\Foundation\Auth\User as Authenticatable;
@@ -12,48 +11,53 @@ use PHPOpenSourceSaver\JWTAuth\Contracts\JWTSubject;
 
 class User extends Authenticatable implements JWTSubject
 {
-    use HasFactory, HasUuids, Notifiable, SoftDeletes;
-
-    protected $keyType = 'string';
-
-    public $incrementing = false;
+    use HasUuids, Notifiable, SoftDeletes;
 
     protected $fillable = [
         'name',
         'email',
-        'national_id',
         'password',
+        'terms_accepted_at',
         'avatar',
-        'is_active',
     ];
 
     protected $hidden = [
         'password',
-        'remember_token',
+        'national_id_encrypted',
+        'national_id_hash',
     ];
 
     protected function casts(): array
     {
         return [
             'email_verified_at' => 'datetime',
+            'terms_accepted_at' => 'datetime',
             'password' => 'hashed',
+            'national_id_encrypted' => 'encrypted',
             'is_active' => 'boolean',
         ];
     }
 
-    public function getJWTIdentifier(): mixed
+
+    public static function hashNationalId(string $nationalId): string
     {
-        return $this->getKey();
+        return hash_hmac('sha256', $nationalId, config('app.key'));
     }
 
-    public function getJWTCustomClaims(): array
+    public function setNationalId(string $nationalId): void
     {
-        return [];
+        $this->national_id_encrypted = $nationalId;
+        $this->national_id_hash = static::hashNationalId($nationalId);
     }
 
-    public function otpCodes(): HasMany
+    public function nationalId(): string
     {
-        return $this->hasMany(OtpCode::class);
+        return $this->national_id_encrypted;
+    }
+
+    public function isVerified(): bool
+    {
+        return $this->email_verified_at !== null;
     }
 
     public function reports(): HasMany
@@ -66,8 +70,19 @@ class User extends Authenticatable implements JWTSubject
         return $this->hasMany(ImageSearch::class);
     }
 
-    public function reviewedMatches(): HasMany
+    public function otpCodes(): HasMany
     {
-        return $this->hasMany(ReportMatch::class, 'reviewed_by');
+        return $this->hasMany(OtpCode::class);
+    }
+
+
+    public function getJWTIdentifier(): mixed
+    {
+        return $this->getKey();
+    }
+
+    public function getJWTCustomClaims(): array
+    {
+        return [];
     }
 }
