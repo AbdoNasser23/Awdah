@@ -18,6 +18,8 @@ return new class extends Migration
             $table->json('data');
             $table->timestamp('read_at')->nullable();
             $table->timestamps();
+            $table->index(['notifiable_type', 'notifiable_id', 'read_at'], 'notifications_unread_index');
+            $table->index(['notifiable_type', 'notifiable_id', 'created_at'], 'notifications_latest_index');
         });
     }
 

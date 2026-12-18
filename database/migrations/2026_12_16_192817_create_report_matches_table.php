@@ -6,9 +6,6 @@ use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
-    /**
-     * Run the migrations.
-     */
     public function up(): void
     {
         Schema::create('report_matches', function (Blueprint $table) {
@@ -16,12 +13,15 @@ return new class extends Migration
             $table->foreignUuid('missing_report_id')->constrained('reports')->cascadeOnDelete();
             $table->foreignUuid('found_report_id')->constrained('reports')->cascadeOnDelete();
             $table->decimal('similarity_score', 5, 2);
-            $table->enum('status', ['pending', 'confirmed', 'rejected'])->default('pending')->index();
-            $table->foreignUuid('reviewed_by')->nullable()->constrained('users')->nullOnDelete();
-            $table->timestamp('reviewed_at')->nullable();
+            $table->enum('status', ['pending', 'confirmed', 'rejected', 'closed_by_other'])->default('pending');
+            $table->timestamp('notified_at')->nullable();   // when the notification was sent
+            $table->timestamp('seen_at')->nullable();       // null = new match
+            $table->timestamp('reminded_at')->nullable();   // 2-day reminder, sent once
+            $table->timestamp('responded_at')->nullable();  // confirm or reject
             $table->timestamps();
-
             $table->unique(['missing_report_id', 'found_report_id']);
+            $table->index('found_report_id');
+            $table->index(['status', 'created_at']);
         });
     }
 

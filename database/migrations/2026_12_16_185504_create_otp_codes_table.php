@@ -6,21 +6,20 @@ use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
-    /**
-     * Run the migrations.
-     */
     public function up(): void
     {
         Schema::create('otp_codes', function (Blueprint $table) {
             $table->uuid('id')->primary();
-            $table->foreignUuid('user_id')->nullable()->constrained('users')->cascadeOnDelete();
-            $table->string('email')->index();
-            $table->string('code');
-            $table->enum('purpose', ['register', 'login', 'reset_password', 'change_email']);
+            $table->foreignUuid('user_id')->constrained()->cascadeOnDelete();
+            $table->string('email');
+            $table->string('code'); 
+            $table->enum('purpose', ['register', 'reset_password']);
             $table->unsignedTinyInteger('attempts')->default(0);
-            $table->timestamp('expires_at')->index();
+            $table->timestamp('expires_at');
             $table->timestamp('used_at')->nullable();
             $table->timestamps();
+
+            $table->index(['email', 'purpose']);
         });
     }
 

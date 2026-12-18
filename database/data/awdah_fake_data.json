@@ -2,359 +2,537 @@
     "users": [
         {
             "id": "11111111-1111-4111-8111-111111111111",
-            "name": "Ahmed Mohamed",
+            "name": "أحمد محمد علي",
             "email": "ahmed@example.test",
-            "national_id": "2900101123456",
-            "email_verified_at": "2026-12-10 10:00:00",
-            "password": "password123",
-            "avatar": "https://example.test/avatars/ahmed.jpg",
+            "national_id": "28506150100112",
+            "email_verified_at": "2026-12-01 09:03:00",
+            "password": "Password123!",
+            "terms_accepted_at": "2026-12-01 09:00:00",
+            "avatar": null,
             "is_active": true,
-            "created_at": "2026-12-10 09:00:00",
-            "updated_at": "2026-12-10 10:00:00",
+            "created_at": "2026-12-01 09:00:00",
+            "updated_at": "2026-12-01 09:03:00",
             "deleted_at": null
         },
         {
-            "id": "22222222-2222-4222-8222-222222222222",
-            "name": "Mona Ali",
+            "id": "11111111-1111-4111-8111-111111111112",
+            "name": "سارة علي حسن",
+            "email": "sara@example.test",
+            "national_id": "29208220200123",
+            "email_verified_at": "2026-12-02 10:05:00",
+            "password": "Password123!",
+            "terms_accepted_at": "2026-12-02 10:00:00",
+            "avatar": null,
+            "is_active": true,
+            "created_at": "2026-12-02 10:00:00",
+            "updated_at": "2026-12-02 10:05:00",
+            "deleted_at": null
+        },
+        {
+            "id": "11111111-1111-4111-8111-111111111113",
+            "name": "منى حسن إبراهيم",
             "email": "mona@example.test",
-            "national_id": "2950502123456",
-            "email_verified_at": "2026-12-11 12:00:00",
-            "password": "password123",
+            "national_id": "28811042100134",
+            "email_verified_at": "2026-12-03 11:05:00",
+            "password": "Password123!",
+            "terms_accepted_at": "2026-12-03 11:00:00",
             "avatar": null,
             "is_active": true,
-            "created_at": "2026-12-11 11:00:00",
-            "updated_at": "2026-12-11 12:00:00",
+            "created_at": "2026-12-03 11:00:00",
+            "updated_at": "2026-12-03 11:05:00",
             "deleted_at": null
         },
         {
-            "id": "33333333-3333-4333-8333-333333333333",
-            "name": "Omar Hassan",
-            "email": "omar@example.test",
-            "national_id": null,
+            "id": "11111111-1111-4111-8111-111111111114",
+            "name": "محمود كمال سعيد",
+            "email": "mahmoud@example.test",
+            "national_id": "28203121200145",
+            "email_verified_at": "2026-12-04 12:05:00",
+            "password": "Password123!",
+            "terms_accepted_at": "2026-12-04 12:00:00",
+            "avatar": null,
+            "is_active": true,
+            "created_at": "2026-12-04 12:00:00",
+            "updated_at": "2026-12-04 12:05:00",
+            "deleted_at": null
+        },
+        {
+            "id": "11111111-1111-4111-8111-111111111115",
+            "name": "هدى إبراهيم فتحي",
+            "email": "huda@example.test",
+            "national_id": "29509182700156",
             "email_verified_at": null,
-            "password": "password123",
+            "password": "Password123!",
+            "terms_accepted_at": "2026-12-18 19:00:00",
             "avatar": null,
             "is_active": true,
-            "created_at": "2026-12-12 08:30:00",
-            "updated_at": "2026-12-12 08:30:00",
-            "deleted_at": null
-        },
-        {
-            "id": "44444444-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
-            "name": "Salma Ibrahim",
-            "email": "salma@example.test",
-            "national_id": "2980303123456",
-            "email_verified_at": "2026-12-12 13:00:00",
-            "password": "password123",
-            "avatar": "https://example.test/avatars/salma.jpg",
-            "is_active": true,
-            "created_at": "2026-12-12 12:00:00",
-            "updated_at": "2026-12-12 13:00:00",
-            "deleted_at": null
-        },
-        {
-            "id": "55555555-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
-            "name": "Khaled Mahmoud",
-            "email": "khaled@example.test",
-            "national_id": "2880705123456",
-            "email_verified_at": "2026-12-13 09:00:00",
-            "password": "password123",
-            "avatar": "https://example.test/avatars/khaled.jpg",
-            "is_active": true,
-            "created_at": "2026-12-13 08:00:00",
-            "updated_at": "2026-12-13 09:00:00",
+            "created_at": "2026-12-18 19:00:00",
+            "updated_at": "2026-12-18 19:00:00",
             "deleted_at": null
         }
     ],
     "otp_codes": [
         {
             "id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa1",
-            "user_id": "11111111-1111-4111-8111-111111111111",
-            "email": "ahmed@example.test",
-            "code": "482915",
-            "purpose": "login",
+            "user_id": "11111111-1111-4111-8111-111111111115",
+            "email": "huda@example.test",
+            "code": "4821",
+            "purpose": "register",
             "attempts": 0,
-            "expires_at": "2026-12-17 16:00:00",
+            "expires_at": "2026-12-18 19:10:00",
             "used_at": null,
-            "created_at": "2026-12-17 15:00:00",
-            "updated_at": "2026-12-17 15:00:00"
+            "created_at": "2026-12-18 19:00:00",
+            "updated_at": "2026-12-18 19:00:00"
         },
         {
             "id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa2",
-            "user_id": null,
-            "email": "newuser@example.test",
-            "code": "731604",
+            "user_id": "11111111-1111-4111-8111-111111111111",
+            "email": "ahmed@example.test",
+            "code": "1357",
             "purpose": "register",
             "attempts": 1,
-            "expires_at": "2026-12-17 16:30:00",
-            "used_at": null,
-            "created_at": "2026-12-17 15:30:00",
-            "updated_at": "2026-12-17 15:35:00"
+            "expires_at": "2026-12-01 09:10:00",
+            "used_at": "2026-12-01 09:03:00",
+            "created_at": "2026-12-01 09:00:00",
+            "updated_at": "2026-12-01 09:03:00"
         },
         {
             "id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa3",
-            "user_id": "22222222-2222-4222-8222-222222222222",
+            "user_id": "11111111-1111-4111-8111-111111111113",
             "email": "mona@example.test",
-            "code": "195820",
+            "code": "2468",
             "purpose": "reset_password",
-            "attempts": 2,
-            "expires_at": "2026-12-16 18:00:00",
-            "used_at": "2026-12-16 17:45:00",
-            "created_at": "2026-12-16 17:30:00",
-            "updated_at": "2026-12-16 17:45:00"
+            "attempts": 0,
+            "expires_at": "2026-12-12 15:10:00",
+            "used_at": "2026-12-12 15:04:00",
+            "created_at": "2026-12-12 15:00:00",
+            "updated_at": "2026-12-12 15:04:00"
         },
         {
             "id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa4",
-            "user_id": "44444444-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
-            "email": "salma@example.test",
-            "code": "628431",
-            "purpose": "change_email",
-            "attempts": 0,
-            "expires_at": "2026-12-17 18:00:00",
+            "user_id": "11111111-1111-4111-8111-111111111112",
+            "email": "sara@example.test",
+            "code": "9753",
+            "purpose": "reset_password",
+            "attempts": 3,
+            "expires_at": "2026-12-17 20:10:00",
             "used_at": null,
-            "created_at": "2026-12-17 17:00:00",
-            "updated_at": "2026-12-17 17:00:00"
+            "created_at": "2026-12-17 20:00:00",
+            "updated_at": "2026-12-17 20:08:00"
         }
     ],
     "reports": [
         {
             "id": "44444444-4444-4444-8444-444444444441",
+            "code": "AwD-M-2026-0002",
+            "person_name": "يوسف أحمد محمد",
+            "short_name": "ي. أ.",
+            "age": 9,
+            "gender": "male",
+            "description": "طفل متوسط الطول، شعره أسود، كان يرتدي تيشرت أخضر وحقيبة مدرسية.",
+            "relation": "أب",
+            "governorate": "القاهرة",
+            "area": "المعادي",
+            "happened_at": "2026-12-08 18:00:00",
+            "handover_location": null,
+            "search_text": "ي. أ. المعادي القاهرة",
+            "ai_indexed_at": "2026-12-08 21:01:00",
+            "published_at": "2026-12-08 21:00:00",
+            "closed_at": null,
+            "last_activity_at": "2026-12-16 18:05:00",
+            "last_reminder_at": null,
+            "deleted_at": null,
             "user_id": "11111111-1111-4111-8111-111111111111",
             "type": "missing",
-            "status": "open",
-            "person_name": "Youssef Ahmed",
-            "national_id": "3120401123456",
-            "age": 14,
-            "gender": "male",
-            "description": "آخر مرة شوهد بالقرب من محطة القطار، وكان يرتدي قميصًا أزرق وبنطالًا أسود.",
-            "city": "Cairo",
-            "area": "Nasr City",
-            "last_seen_date": "2026-12-14",
-            "closed_at": null,
-            "created_at": "2026-12-14 15:00:00",
-            "updated_at": "2026-12-14 15:00:00",
-            "deleted_at": null
+            "status": "published",
+            "created_at": "2026-12-08 20:40:00",
+            "updated_at": "2026-12-16 18:05:00"
         },
         {
             "id": "44444444-4444-4444-8444-444444444442",
-            "user_id": "22222222-2222-4222-8222-222222222222",
-            "type": "found",
-            "status": "open",
-            "person_name": "Youssef Ahmed",
-            "national_id": "3120401123456",
-            "age": 14,
-            "gender": "male",
-            "description": "تم العثور على طفل بالقرب من مدينة نصر ويحتاج إلى التواصل مع أسرته.",
-            "city": "Cairo",
-            "area": "Nasr City",
-            "last_seen_date": "2026-12-15",
+            "code": "AwD-M-2026-0003",
+            "person_name": "ملك محمود حسن",
+            "short_name": "م. م.",
+            "age": 6,
+            "gender": "female",
+            "description": "طفلة شعرها بني طويل، ترتدي فستانًا وردي اللون وحذاء أبيض.",
+            "relation": "أم",
+            "governorate": "الجيزة",
+            "area": "فيصل",
+            "happened_at": "2026-12-15 08:45:00",
+            "handover_location": null,
+            "search_text": "م. م. فيصل الجيزة",
+            "ai_indexed_at": "2026-12-15 11:31:00",
+            "published_at": "2026-12-15 11:30:00",
             "closed_at": null,
-            "created_at": "2026-12-15 09:00:00",
-            "updated_at": "2026-12-15 09:00:00",
-            "deleted_at": null
+            "last_activity_at": "2026-12-17 11:22:00",
+            "last_reminder_at": null,
+            "deleted_at": null,
+            "user_id": "11111111-1111-4111-8111-111111111113",
+            "type": "missing",
+            "status": "published",
+            "created_at": "2026-12-15 11:00:00",
+            "updated_at": "2026-12-17 11:22:00"
         },
         {
             "id": "44444444-4444-4444-8444-444444444443",
-            "user_id": "33333333-3333-4333-8333-333333333333",
-            "type": "missing",
-            "status": "matched",
-            "person_name": "Salma Omar",
-            "national_id": null,
-            "age": 22,
-            "gender": "female",
-            "description": "اختفت بعد خروجها من الجامعة وكانت تحمل حقيبة سوداء.",
-            "city": "Giza",
-            "area": "Dokki",
-            "last_seen_date": "2026-12-13",
+            "code": null,
+            "person_name": "عمر خالد",
+            "short_name": null,
+            "age": 11,
+            "gender": null,
+            "description": null,
+            "relation": null,
+            "governorate": "القاهرة",
+            "area": null,
+            "happened_at": null,
+            "handover_location": null,
+            "search_text": null,
+            "ai_indexed_at": null,
+            "published_at": null,
             "closed_at": null,
-            "created_at": "2026-12-13 18:00:00",
-            "updated_at": "2026-12-16 11:00:00",
-            "deleted_at": null
+            "last_activity_at": "2026-12-17 22:00:00",
+            "last_reminder_at": null,
+            "deleted_at": null,
+            "user_id": "11111111-1111-4111-8111-111111111111",
+            "type": "missing",
+            "status": "draft",
+            "created_at": "2026-12-17 22:00:00",
+            "updated_at": "2026-12-17 22:00:00"
         },
         {
             "id": "44444444-4444-4444-8444-444444444444",
-            "user_id": "11111111-1111-4111-8111-111111111111",
-            "type": "found",
-            "status": "open",
-            "person_name": "Unidentified Woman",
-            "national_id": null,
-            "age": 22,
-            "gender": "female",
-            "description": "سيدة تم العثور عليها بالقرب من ميدان الدقي.",
-            "city": "Giza",
-            "area": "Dokki",
-            "last_seen_date": "2026-12-15",
-            "closed_at": null,
-            "created_at": "2026-12-15 14:00:00",
-            "updated_at": "2026-12-15 14:00:00",
-            "deleted_at": null
+            "code": "AwD-M-2026-0001",
+            "person_name": "آدم محمود كمال",
+            "short_name": "آ. م.",
+            "age": 12,
+            "gender": "male",
+            "description": "ولد نحيف، يرتدي جاكيت رمادي وبنطلون جينز، وعنده علامة صغيرة فوق الحاجب.",
+            "relation": "أب",
+            "governorate": "الدقهلية",
+            "area": "المنصورة",
+            "happened_at": "2026-12-07 16:00:00",
+            "handover_location": null,
+            "search_text": "آ. م. المنصورة الدقهلية",
+            "ai_indexed_at": "2026-12-07 19:01:00",
+            "published_at": "2026-12-07 19:00:00",
+            "closed_at": "2026-12-12 14:20:00",
+            "last_activity_at": "2026-12-12 14:20:00",
+            "last_reminder_at": null,
+            "deleted_at": null,
+            "user_id": "11111111-1111-4111-8111-111111111114",
+            "type": "missing",
+            "status": "found",
+            "created_at": "2026-12-07 18:30:00",
+            "updated_at": "2026-12-12 14:20:00"
         },
         {
             "id": "44444444-4444-4444-8444-444444444445",
-            "user_id": "44444444-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
-            "type": "missing",
-            "status": "open",
-            "person_name": "Mostafa Ibrahim",
-            "national_id": null,
-            "age": 35,
+            "code": "AwD-F-2026-0002",
+            "person_name": null,
+            "short_name": null,
+            "age": 9,
             "gender": "male",
-            "description": "رجل مفقود منذ مغادرته المنزل في منطقة المعادي، وكان يرتدي جاكيتًا رماديًا.",
-            "city": "Cairo",
-            "area": "Maadi",
-            "last_seen_date": "2026-12-16",
+            "description": "طفل يرتدي تيشرت أزرق وبنطلون جينز، حافي القدمين، لا يتذكر عنوانه.",
+            "relation": null,
+            "governorate": "القاهرة",
+            "area": "سوق المعادي",
+            "happened_at": "2026-12-16 17:30:00",
+            "handover_location": "قسم شرطة المعادي",
+            "search_text": "المعادي القاهرة",
+            "ai_indexed_at": "2026-12-16 18:01:00",
+            "published_at": "2026-12-16 18:00:00",
             "closed_at": null,
-            "created_at": "2026-12-16 10:00:00",
-            "updated_at": "2026-12-16 10:00:00",
-            "deleted_at": null
+            "last_activity_at": "2026-12-16 18:05:00",
+            "last_reminder_at": null,
+            "deleted_at": null,
+            "user_id": "11111111-1111-4111-8111-111111111112",
+            "type": "found",
+            "status": "published",
+            "created_at": "2026-12-16 17:50:00",
+            "updated_at": "2026-12-16 18:05:00"
         },
         {
             "id": "44444444-4444-4444-8444-444444444446",
-            "user_id": "55555555-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
-            "type": "found",
-            "status": "open",
-            "person_name": "Unidentified Man",
-            "national_id": null,
-            "age": 35,
-            "gender": "male",
-            "description": "تم العثور على رجل بالقرب من محطة مترو المعادي.",
-            "city": "Cairo",
-            "area": "Maadi",
-            "last_seen_date": "2026-12-16",
+            "code": "AwD-F-2026-0003",
+            "person_name": null,
+            "short_name": null,
+            "age": 7,
+            "gender": "female",
+            "description": "طفلة ترتدي جاكيت أصفر وتحمل لعبة على شكل دب.",
+            "relation": null,
+            "governorate": "الإسكندرية",
+            "area": "محطة مصر",
+            "happened_at": "2026-12-17 10:15:00",
+            "handover_location": "قسم شرطة محرم بك",
+            "search_text": "محطة مصر الإسكندرية",
+            "ai_indexed_at": "2026-12-17 11:01:00",
+            "published_at": "2026-12-17 11:00:00",
             "closed_at": null,
-            "created_at": "2026-12-16 13:00:00",
-            "updated_at": "2026-12-16 13:00:00",
-            "deleted_at": null
+            "last_activity_at": "2026-12-17 11:22:00",
+            "last_reminder_at": null,
+            "deleted_at": null,
+            "user_id": "11111111-1111-4111-8111-111111111114",
+            "type": "found",
+            "status": "published",
+            "created_at": "2026-12-17 10:40:00",
+            "updated_at": "2026-12-17 11:22:00"
+        },
+        {
+            "id": "44444444-4444-4444-8444-444444444447",
+            "code": null,
+            "person_name": null,
+            "short_name": null,
+            "age": 10,
+            "gender": "male",
+            "description": null,
+            "relation": null,
+            "governorate": "الجيزة",
+            "area": null,
+            "happened_at": null,
+            "handover_location": null,
+            "search_text": null,
+            "ai_indexed_at": null,
+            "published_at": null,
+            "closed_at": null,
+            "last_activity_at": "2026-12-18 09:00:00",
+            "last_reminder_at": null,
+            "deleted_at": null,
+            "user_id": "11111111-1111-4111-8111-111111111112",
+            "type": "found",
+            "status": "draft",
+            "created_at": "2026-12-18 09:00:00",
+            "updated_at": "2026-12-18 09:00:00"
+        },
+        {
+            "id": "44444444-4444-4444-8444-444444444448",
+            "code": "AwD-F-2026-0001",
+            "person_name": null,
+            "short_name": null,
+            "age": 12,
+            "gender": "male",
+            "description": "ولد يرتدي جاكيت رمادي وبنطلون جينز، هادئ ولا يتذكر اسم الشارع.",
+            "relation": null,
+            "governorate": "القاهرة",
+            "area": "محطة مترو الشهداء",
+            "happened_at": "2026-12-10 11:45:00",
+            "handover_location": "قسم شرطة الأزبكية",
+            "search_text": "محطة مترو الشهداء القاهرة",
+            "ai_indexed_at": "2026-12-10 12:31:00",
+            "published_at": "2026-12-10 12:30:00",
+            "closed_at": "2026-12-12 14:20:00",
+            "last_activity_at": "2026-12-12 14:20:00",
+            "last_reminder_at": null,
+            "deleted_at": null,
+            "user_id": "11111111-1111-4111-8111-111111111112",
+            "type": "found",
+            "status": "found",
+            "created_at": "2026-12-10 12:10:00",
+            "updated_at": "2026-12-12 14:20:00"
         }
     ],
     "report_images": [
         {
             "id": "55555555-5555-4555-8555-555555555551",
             "report_id": "44444444-4444-4444-8444-444444444441",
-            "image_url": "https://example.test/reports/youssef-missing-1.jpg",
-            "face_embedding": null,
-            "ai_status": "pending",
+            "image_url": "https://example.test/reports/yousef-missing-1.jpg",
+            "face_embedding": {
+                "model": "demo",
+                "vector": [
+                    0.11,
+                    0.22,
+                    0.33
+                ]
+            },
+            "ai_status": "processed",
             "is_primary": true,
             "sort_order": 0,
-            "created_at": "2026-12-14 15:05:00",
-            "updated_at": "2026-12-14 15:05:00"
+            "created_at": "2026-12-08 20:45:00",
+            "updated_at": "2026-12-08 20:45:00"
         },
         {
             "id": "55555555-5555-4555-8555-555555555552",
-            "report_id": "44444444-4444-4444-8444-444444444442",
-            "image_url": "https://example.test/reports/youssef-found-1.jpg",
-            "face_embedding": {
-                "model": "demo",
-                "vector": [
-                    0.12,
-                    0.34,
-                    0.56
-                ]
-            },
-            "ai_status": "processed",
-            "is_primary": true,
-            "sort_order": 0,
-            "created_at": "2026-12-15 09:10:00",
-            "updated_at": "2026-12-15 09:15:00"
-        },
-        {
-            "id": "55555555-5555-4555-8555-555555555553",
-            "report_id": "44444444-4444-4444-8444-444444444443",
-            "image_url": "https://example.test/reports/salma-missing-1.jpg",
-            "face_embedding": {
-                "model": "demo",
-                "vector": [
-                    0.21,
-                    0.43,
-                    0.65
-                ]
-            },
-            "ai_status": "processed",
-            "is_primary": true,
-            "sort_order": 0,
-            "created_at": "2026-12-13 18:10:00",
-            "updated_at": "2026-12-13 18:20:00"
-        },
-        {
-            "id": "55555555-5555-4555-8555-555555555554",
-            "report_id": "44444444-4444-4444-8444-444444444444",
-            "image_url": "https://example.test/reports/unidentified-found-1.jpg",
-            "face_embedding": null,
-            "ai_status": "failed",
-            "is_primary": true,
-            "sort_order": 0,
-            "created_at": "2026-12-15 14:10:00",
-            "updated_at": "2026-12-15 14:12:00"
-        },
-        {
-            "id": "55555555-5555-4555-8555-555555555555",
-            "report_id": "44444444-4444-4444-8444-444444444445",
-            "image_url": "https://example.test/reports/mostafa-missing-1.jpg",
-            "face_embedding": null,
-            "ai_status": "pending",
-            "is_primary": true,
-            "sort_order": 0,
-            "created_at": "2026-12-16 10:05:00",
-            "updated_at": "2026-12-16 10:05:00"
-        },
-        {
-            "id": "55555555-5555-4555-8555-555555555556",
-            "report_id": "44444444-4444-4444-8444-444444444446",
-            "image_url": "https://example.test/reports/unidentified-man-1.jpg",
-            "face_embedding": {
-                "model": "demo",
-                "vector": [
-                    0.31,
-                    0.52,
-                    0.74
-                ]
-            },
-            "ai_status": "processed",
-            "is_primary": true,
-            "sort_order": 0,
-            "created_at": "2026-12-16 13:05:00",
-            "updated_at": "2026-12-16 13:10:00"
-        },
-        {
-            "id": "55555555-5555-4555-8555-555555555557",
             "report_id": "44444444-4444-4444-8444-444444444441",
-            "image_url": "https://example.test/reports/youssef-missing-2.jpg",
+            "image_url": "https://example.test/reports/yousef-missing-2.jpg",
             "face_embedding": {
                 "model": "demo",
                 "vector": [
-                    0.14,
-                    0.36,
-                    0.58
+                    0.11,
+                    0.22,
+                    0.33
                 ]
             },
             "ai_status": "processed",
             "is_primary": false,
             "sort_order": 1,
-            "created_at": "2026-12-14 15:06:00",
-            "updated_at": "2026-12-14 15:06:00"
+            "created_at": "2026-12-08 20:46:00",
+            "updated_at": "2026-12-08 20:46:00"
+        },
+        {
+            "id": "55555555-5555-4555-8555-555555555553",
+            "report_id": "44444444-4444-4444-8444-444444444442",
+            "image_url": "https://example.test/reports/malak-missing-1.jpg",
+            "face_embedding": {
+                "model": "demo",
+                "vector": [
+                    0.11,
+                    0.22,
+                    0.33
+                ]
+            },
+            "ai_status": "processed",
+            "is_primary": true,
+            "sort_order": 0,
+            "created_at": "2026-12-15 11:05:00",
+            "updated_at": "2026-12-15 11:05:00"
+        },
+        {
+            "id": "55555555-5555-4555-8555-555555555554",
+            "report_id": "44444444-4444-4444-8444-444444444442",
+            "image_url": "https://example.test/reports/malak-missing-2.jpg",
+            "face_embedding": null,
+            "ai_status": "pending",
+            "is_primary": false,
+            "sort_order": 1,
+            "created_at": "2026-12-15 11:06:00",
+            "updated_at": "2026-12-15 11:06:00"
+        },
+        {
+            "id": "55555555-5555-4555-8555-555555555555",
+            "report_id": "44444444-4444-4444-8444-444444444443",
+            "image_url": "https://example.test/reports/omar-draft-1.jpg",
+            "face_embedding": null,
+            "ai_status": "pending",
+            "is_primary": true,
+            "sort_order": 0,
+            "created_at": "2026-12-17 22:01:00",
+            "updated_at": "2026-12-17 22:01:00"
+        },
+        {
+            "id": "55555555-5555-4555-8555-555555555556",
+            "report_id": "44444444-4444-4444-8444-444444444444",
+            "image_url": "https://example.test/reports/adam-missing-1.jpg",
+            "face_embedding": {
+                "model": "demo",
+                "vector": [
+                    0.11,
+                    0.22,
+                    0.33
+                ]
+            },
+            "ai_status": "processed",
+            "is_primary": true,
+            "sort_order": 0,
+            "created_at": "2026-12-07 18:35:00",
+            "updated_at": "2026-12-07 18:35:00"
+        },
+        {
+            "id": "55555555-5555-4555-8555-555555555557",
+            "report_id": "44444444-4444-4444-8444-444444444445",
+            "image_url": "https://example.test/reports/found-maadi-1.jpg",
+            "face_embedding": {
+                "model": "demo",
+                "vector": [
+                    0.11,
+                    0.22,
+                    0.33
+                ]
+            },
+            "ai_status": "processed",
+            "is_primary": true,
+            "sort_order": 0,
+            "created_at": "2026-12-16 17:55:00",
+            "updated_at": "2026-12-16 17:55:00"
+        },
+        {
+            "id": "55555555-5555-4555-8555-555555555558",
+            "report_id": "44444444-4444-4444-8444-444444444446",
+            "image_url": "https://example.test/reports/found-alex-1.jpg",
+            "face_embedding": {
+                "model": "demo",
+                "vector": [
+                    0.11,
+                    0.22,
+                    0.33
+                ]
+            },
+            "ai_status": "processed",
+            "is_primary": true,
+            "sort_order": 0,
+            "created_at": "2026-12-17 10:45:00",
+            "updated_at": "2026-12-17 10:45:00"
+        },
+        {
+            "id": "55555555-5555-4555-8555-555555555559",
+            "report_id": "44444444-4444-4444-8444-444444444448",
+            "image_url": "https://example.test/reports/found-shohada-1.jpg",
+            "face_embedding": {
+                "model": "demo",
+                "vector": [
+                    0.11,
+                    0.22,
+                    0.33
+                ]
+            },
+            "ai_status": "processed",
+            "is_primary": true,
+            "sort_order": 0,
+            "created_at": "2026-12-10 12:15:00",
+            "updated_at": "2026-12-10 12:15:00"
         }
     ],
     "report_matches": [
         {
             "id": "66666666-6666-4666-8666-666666666661",
-            "missing_report_id": "44444444-4444-4444-8444-444444444443",
-            "found_report_id": "44444444-4444-4444-8444-444444444444",
+            "missing_report_id": "44444444-4444-4444-8444-444444444441",
+            "found_report_id": "44444444-4444-4444-8444-444444444445",
             "similarity_score": "87.45",
             "status": "pending",
-            "reviewed_by": null,
-            "reviewed_at": null,
-            "created_at": "2026-12-16 11:00:00",
-            "updated_at": "2026-12-16 11:00:00"
+            "notified_at": "2026-12-16 18:05:00",
+            "seen_at": null,
+            "reminded_at": null,
+            "responded_at": null,
+            "created_at": "2026-12-16 18:04:00",
+            "updated_at": "2026-12-16 18:05:00"
         },
         {
             "id": "66666666-6666-4666-8666-666666666662",
-            "missing_report_id": "44444444-4444-4444-8444-444444444441",
-            "found_report_id": "44444444-4444-4444-8444-444444444442",
-            "similarity_score": "96.20",
+            "missing_report_id": "44444444-4444-4444-8444-444444444442",
+            "found_report_id": "44444444-4444-4444-8444-444444444446",
+            "similarity_score": "72.10",
+            "status": "rejected",
+            "notified_at": "2026-12-17 11:05:00",
+            "seen_at": "2026-12-17 11:20:00",
+            "reminded_at": null,
+            "responded_at": "2026-12-17 11:22:00",
+            "created_at": "2026-12-17 11:04:00",
+            "updated_at": "2026-12-17 11:22:00"
+        },
+        {
+            "id": "66666666-6666-4666-8666-666666666663",
+            "missing_report_id": "44444444-4444-4444-8444-444444444444",
+            "found_report_id": "44444444-4444-4444-8444-444444444448",
+            "similarity_score": "93.80",
             "status": "confirmed",
-            "reviewed_by": "11111111-1111-4111-8111-111111111111",
-            "reviewed_at": "2026-12-16 13:00:00",
-            "created_at": "2026-12-15 10:00:00",
-            "updated_at": "2026-12-16 13:00:00"
+            "notified_at": "2026-12-10 12:35:00",
+            "seen_at": "2026-12-10 12:50:00",
+            "reminded_at": "2026-12-12 10:00:00",
+            "responded_at": "2026-12-12 14:20:00",
+            "created_at": "2026-12-10 12:34:00",
+            "updated_at": "2026-12-12 14:20:00"
+        },
+        {
+            "id": "66666666-6666-4666-8666-666666666664",
+            "missing_report_id": "44444444-4444-4444-8444-444444444441",
+            "found_report_id": "44444444-4444-4444-8444-444444444448",
+            "similarity_score": "66.30",
+            "status": "closed_by_other",
+            "notified_at": "2026-12-10 12:35:00",
+            "seen_at": null,
+            "reminded_at": null,
+            "responded_at": null,
+            "created_at": "2026-12-10 12:34:00",
+            "updated_at": "2026-12-12 14:20:00"
         }
     ],
     "image_searches": [
@@ -374,103 +552,143 @@
             "results_snapshot": {
                 "matches": [
                     {
-                        "report_id": "44444444-4444-4444-8444-444444444442",
-                        "score": 96.2
+                        "report_id": "44444444-4444-4444-8444-444444444445",
+                        "score": 91.7
                     }
                 ]
             },
-            "expires_at": "2026-12-23 12:00:00",
-            "created_at": "2026-12-16 12:00:00",
-            "updated_at": "2026-12-16 12:00:00"
+            "expires_at": "2026-12-18 09:00:00",
+            "created_at": "2026-12-17 09:00:00",
+            "updated_at": "2026-12-17 09:00:00"
         },
         {
             "id": "77777777-7777-4777-8777-777777777772",
-            "user_id": "22222222-2222-4222-8222-222222222222",
-            "image_url": "https://example.test/searches/search-mona-age.jpg",
-            "face_embedding": null,
-            "search_type": "age_progression",
-            "results_snapshot": null,
-            "expires_at": "2026-12-20 12:00:00",
-            "created_at": "2026-12-16 12:10:00",
-            "updated_at": "2026-12-16 12:10:00"
-        },
-        {
-            "id": "77777777-7777-4777-8777-777777777773",
-            "user_id": "44444444-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
-            "image_url": "https://example.test/searches/search-salma-1.jpg",
+            "user_id": "11111111-1111-4111-8111-111111111113",
+            "image_url": "https://example.test/searches/search-mona-1.jpg",
             "face_embedding": {
                 "model": "demo",
                 "vector": [
-                    0.41,
-                    0.52,
-                    0.63
+                    0.11,
+                    0.22,
+                    0.33
+                ]
+            },
+            "search_type": "age_progression",
+            "results_snapshot": {
+                "matches": [
+                    {
+                        "report_id": "44444444-4444-4444-8444-444444444446",
+                        "score": 68.4
+                    }
+                ]
+            },
+            "expires_at": "2026-12-19 08:30:00",
+            "created_at": "2026-12-18 08:30:00",
+            "updated_at": "2026-12-18 08:30:00"
+        },
+        {
+            "id": "77777777-7777-4777-8777-777777777773",
+            "user_id": "11111111-1111-4111-8111-111111111114",
+            "image_url": "https://example.test/searches/search-mahmoud-1.jpg",
+            "face_embedding": {
+                "model": "demo",
+                "vector": [
+                    0.11,
+                    0.22,
+                    0.33
                 ]
             },
             "search_type": "standard",
             "results_snapshot": {
                 "matches": []
             },
-            "expires_at": "2026-12-24 10:00:00",
-            "created_at": "2026-12-17 10:00:00",
-            "updated_at": "2026-12-17 10:00:00"
+            "expires_at": "2026-12-19 10:00:00",
+            "created_at": "2026-12-18 10:00:00",
+            "updated_at": "2026-12-18 10:00:00"
         }
     ],
     "notifications": [
         {
             "id": "88888888-8888-4888-8888-888888888881",
-            "type": "App\\Notifications\\PotentialMatchFound",
+            "type": "App\\Notifications\\PossibleMatchNotification",
             "notifiable_type": "App\\Models\\User",
             "notifiable_id": "11111111-1111-4111-8111-111111111111",
             "data": {
-                "title": "Potential match found",
-                "message": "A possible match was found for your report.",
-                "report_match_id": "66666666-6666-4666-8666-666666666662"
+                "message": "فيه حالة محتمل تكون ابنك، افتح التفاصيل.",
+                "report_match_id": "66666666-6666-4666-8666-666666666661",
+                "report_id": "44444444-4444-4444-8444-444444444441"
             },
             "read_at": null,
-            "created_at": "2026-12-16 13:05:00",
-            "updated_at": "2026-12-16 13:05:00"
+            "created_at": "2026-12-16 18:05:00",
+            "updated_at": "2026-12-16 18:05:00"
         },
         {
             "id": "88888888-8888-4888-8888-888888888882",
-            "type": "App\\Notifications\\ReportStatusUpdated",
+            "type": "App\\Notifications\\CaseClosedNotification",
             "notifiable_type": "App\\Models\\User",
-            "notifiable_id": "22222222-2222-4222-8222-222222222222",
+            "notifiable_id": "11111111-1111-4111-8111-111111111111",
             "data": {
-                "title": "Report updated",
-                "message": "Your report status has been updated.",
-                "report_id": "44444444-4444-4444-8444-444444444442"
+                "message": "الحالة اللي وصلتلك اتقفلت، راجع بلاغك.",
+                "report_match_id": "66666666-6666-4666-8666-666666666664",
+                "report_id": "44444444-4444-4444-8444-444444444441"
             },
-            "read_at": "2026-12-16 15:00:00",
-            "created_at": "2026-12-16 14:00:00",
-            "updated_at": "2026-12-16 15:00:00"
+            "read_at": null,
+            "created_at": "2026-12-12 14:21:00",
+            "updated_at": "2026-12-12 14:21:00"
         },
         {
             "id": "88888888-8888-4888-8888-888888888883",
-            "type": "App\\Notifications\\PotentialMatchFound",
+            "type": "App\\Notifications\\PossibleMatchNotification",
             "notifiable_type": "App\\Models\\User",
-            "notifiable_id": "33333333-3333-4333-8333-333333333333",
+            "notifiable_id": "11111111-1111-4111-8111-111111111113",
             "data": {
-                "title": "Matching report found",
-                "message": "A possible match was found for Salma Omar.",
-                "report_match_id": "66666666-6666-4666-8666-666666666661"
+                "message": "فيه حالة محتمل تكون ابنتك، افتح التفاصيل.",
+                "report_match_id": "66666666-6666-4666-8666-666666666662",
+                "report_id": "44444444-4444-4444-8444-444444444442"
             },
-            "read_at": null,
-            "created_at": "2026-12-16 11:05:00",
-            "updated_at": "2026-12-16 11:05:00"
+            "read_at": "2026-12-17 11:20:00",
+            "created_at": "2026-12-17 11:05:00",
+            "updated_at": "2026-12-17 11:05:00"
         },
         {
             "id": "88888888-8888-4888-8888-888888888884",
-            "type": "App\\Notifications\\ReportStatusUpdated",
+            "type": "App\\Notifications\\PossibleMatchNotification",
             "notifiable_type": "App\\Models\\User",
-            "notifiable_id": "44444444-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+            "notifiable_id": "11111111-1111-4111-8111-111111111114",
             "data": {
-                "title": "Report received",
-                "message": "Your missing person report has been created successfully.",
-                "report_id": "44444444-4444-4444-8444-444444444445"
+                "message": "فيه حالة محتمل تكون ابنك، افتح التفاصيل.",
+                "report_match_id": "66666666-6666-4666-8666-666666666663",
+                "report_id": "44444444-4444-4444-8444-444444444444"
             },
-            "read_at": "2026-12-17 10:30:00",
-            "created_at": "2026-12-16 10:10:00",
-            "updated_at": "2026-12-17 10:30:00"
+            "read_at": "2026-12-10 12:50:00",
+            "created_at": "2026-12-10 12:35:00",
+            "updated_at": "2026-12-10 12:35:00"
+        },
+        {
+            "id": "88888888-8888-4888-8888-888888888885",
+            "type": "App\\Notifications\\ReminderNotification",
+            "notifiable_type": "App\\Models\\User",
+            "notifiable_id": "11111111-1111-4111-8111-111111111114",
+            "data": {
+                "message": "هل ده ابنك؟ راجع الحالة.",
+                "report_match_id": "66666666-6666-4666-8666-666666666663",
+                "report_id": "44444444-4444-4444-8444-444444444444"
+            },
+            "read_at": "2026-12-12 10:30:00",
+            "created_at": "2026-12-12 10:00:00",
+            "updated_at": "2026-12-12 10:00:00"
+        }
+    ],
+    "case_code_sequences": [
+        {
+            "type": "missing",
+            "year": 2026,
+            "last_number": 3
+        },
+        {
+            "type": "found",
+            "year": 2026,
+            "last_number": 3
         }
     ]
 }
